@@ -105,4 +105,5 @@ function finishSpeech() {
     And enterprises of great pith and moment
     With this regard their currents turn awry
     And lose the name of action.`;
+    setTimeout(placeholder, 1000);
 }
